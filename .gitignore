@@ -1,3 +1,25 @@
-# Backup files
+# Secrets
+.env
+backend/.env
+*.pem
+
+# Python
+backend/venv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Backups / editor
 backups/
 *.bak
+.DS_Store
+.idea/
+.vscode/
+
+# Logs / local
+*.log
+.cache/
